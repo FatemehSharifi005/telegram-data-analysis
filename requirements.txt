@@ -1,0 +1,8 @@
+pandas
+numpy
+matplotlib
+jupyter
+jdatetime
+arabic-reshaper
+python-bidi
+openpyxl
